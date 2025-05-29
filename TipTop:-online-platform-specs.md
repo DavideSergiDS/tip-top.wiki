@@ -1,6 +1,6 @@
 Nowdays, finding skilled artisans who align with your specific needs can be a challenge. The process often requires tapping into local networks, building trust, and sometimes relying on word-of-mouth recommendations. Online platforms and social media groups have made it somewhat easier to discover artisans, but building a strong connection often still requires direct, personal interaction and shared understanding.
 
-_ArtiExpress_ is online platform aiming to speedup and simplify the process of finding and booking local artisans based on specific locations or geographical areas.
+_TipTop_ is online platform aiming to speedup and simplify the process of finding and booking local artisans based on specific locations or geographical areas.
 
 ## Platform capabilities
 
